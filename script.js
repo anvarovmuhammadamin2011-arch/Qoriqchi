@@ -3,7 +3,7 @@ const downloadBtn = document.getElementById("downloadBtn");
 const statusEl = document.getElementById("status");
 
 // Yuklab olinadigan fayl (index.html bilan bir papkada turadi)
-const FILE_NAME = "curbox-android-kt-rewrite.zip";
+const FILE_NAME = "MBSI-Qoriqchi-V3.apk";
 
 downloadBtn.addEventListener("click", () => {
   const a = document.createElement("a");
