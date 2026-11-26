@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MBSI Qoriqchi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fon bezaklari -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="blob blob-1" aria-hidden="true"></div>
+  <div class="blob blob-2" aria-hidden="true"></div>
+
+  <main class="card">
+    <div class="badge">
+      <span class="dot"></span> Himoyalangan tizim
+    </div>
+
+    <div class="shield" aria-hidden="true">
+      <div class="shield-ring"></div>
+      <div class="shield-ring ring-2"></div>
+      <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5l8-3z"></path>
+        <path d="M9 12l2 2 4-4"></path>
+      </svg>
+    </div>
+
+    <h1>MBSI <span>Qoriqchi</span></h1>
+    <p class="subtitle">Xavfsizlik va himoya ilovasi — qurilmangizni ishonchli qo'riqlang.</p>
+
+    <button id="downloadBtn" class="download-btn">
+      <span class="btn-glow"></span>
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+        <polyline points="7 10 12 15 17 10"></polyline>
+        <line x1="12" y1="15" x2="12" y2="3"></line>
+      </svg>
+      <span class="btn-text">Yuklab olish</span>
+    </button>
+
+    <p id="status" class="status" role="status"></p>
+
+    <div class="file-chip">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+        <polyline points="14 2 14 8 20 8"></polyline>
+      </svg>
+      <span>curbox-android-kt-rewrite</span>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <div class="feature-ico">🛡️</div>
+        <span>Real vaqt himoya</span>
+      </div>
+      <div class="feature">
+        <div class="feature-ico">⚡</div>
+        <span>Tez va yengil</span>
+      </div>
+      <div class="feature">
+        <div class="feature-ico">🔒</div>
+        <span>Maxfiylik</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="foot">© 2026 MBSI Qoriqchi</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

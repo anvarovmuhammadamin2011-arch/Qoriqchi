@@ -1,0 +1,7 @@
+# Katta yuklab olinadigan fayl — GitHub Release orqali tarqatiladi, repoga kirmaydi
+curbox-android-kt-rewrite.zip
+*.zip
+
+# OS / tahrirlagich
+.DS_Store
+Thumbs.db
