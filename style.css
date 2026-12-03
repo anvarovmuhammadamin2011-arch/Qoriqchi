@@ -32,7 +32,7 @@ body {
   background:
     radial-gradient(900px 600px at 50% -10%, #16224a 0%, transparent 60%),
     linear-gradient(160deg, var(--bg) 0%, var(--bg-2) 100%);
-  overflow: hidden;
+  overflow-x: hidden;
   padding: 24px;
   position: relative;
 }
@@ -286,6 +286,42 @@ h1 span {
 .file-chip span {
   color: var(--text);
   font-weight: 600;
+}
+
+/* --- O'rnatgandan keyin --- */
+.steps {
+  margin-top: 16px;
+  text-align: left;
+  font-size: 0.84rem;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+
+.steps summary {
+  cursor: pointer;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.steps p {
+  margin: 10px 0 6px;
+  line-height: 1.5;
+}
+
+.steps ol {
+  padding-left: 20px;
+  line-height: 1.55;
+}
+
+.steps li + li {
+  margin-top: 4px;
+}
+
+.steps b {
+  color: var(--text);
 }
 
 /* --- Features --- */

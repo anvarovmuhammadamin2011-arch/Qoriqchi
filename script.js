@@ -7,7 +7,7 @@ const FILE_NAME = "MBSI-Qoriqchi-V3.apk";
 
 downloadBtn.addEventListener("click", () => {
   const a = document.createElement("a");
-  a.href = FILE_NAME;        // shu papkadagi ZIP fayl
+  a.href = FILE_NAME;        // shu papkadagi APK fayl
   a.download = FILE_NAME;
   document.body.appendChild(a);
   a.click();
