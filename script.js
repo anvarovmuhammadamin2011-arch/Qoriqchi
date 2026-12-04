@@ -5,7 +5,7 @@ const statusEl = document.getElementById("status");
 // Yuklab olinadigan fayl (index.html bilan bir papkada turadi)
 const FILE_NAME = "MBSI-Qoriqchi-V3.apk";
 // Ilova versiyasi: yangi APK qo'yilganda shu raqam ham oshiriladi, shunda brauzer eski nusxani bermaydi
-const APP_VERSION = "11";
+const APP_VERSION = "12";
 
 downloadBtn.addEventListener("click", () => {
   const a = document.createElement("a");
