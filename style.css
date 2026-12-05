@@ -324,6 +324,49 @@ h1 span {
   color: var(--text);
 }
 
+/* --- Boshqa qurilmalar (Mac, iPhone) --- */
+.other-title {
+  margin-top: 26px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  text-align: left;
+}
+
+.platform {
+  margin-top: 10px;
+}
+
+.link-btn {
+  display: inline-block;
+  margin: 12px 0 2px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  color: var(--bg);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  text-decoration: none;
+}
+
+.link-btn:hover {
+  filter: brightness(1.08);
+}
+
+.steps pre {
+  margin: 6px 0 10px;
+  padding: 10px 12px;
+  overflow-x: auto;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.steps code {
+  font-family: Consolas, "SF Mono", Menlo, monospace;
+  font-size: 0.8rem;
+  color: var(--text);
+}
+
 /* --- Features --- */
 .features {
   display: flex;
